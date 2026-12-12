@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>نوین یدک شهریار | لوازم یدکی ایران‌خودرو و سایپا</title>
+<meta name="description" content="لوازم یدکی خودروهای ایران‌خودرو و سایپا در نوین یدک شهریار">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="#"><b>ن</b>نوین یدک شهریار</a>
+    <nav class="nav" id="nav"><ul>
+      <li><a href="#">خانه</a></li><li><a href="#shop">قطعات</a></li><li><a href="#about">درباره ما</a></li><li><a href="#faq">سوالات متداول</a></li><li><a href="#contact">تماس با ما</a></li>
+    </ul></nav>
+    <div class="tools">
+      <button class="tool" id="cart-btn" type="button" aria-label="سبد خرید"><span data-icon="cart"></span><span class="count" id="count" hidden></span></button>
+      <button class="tool burger" type="button" aria-label="منو" aria-expanded="false" data-icon="menu"></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero"><div class="wrap">
+    <h1>قطعه درست برای خودروی شما</h1>
+    <p class="lead">لوازم یدکی خودروهای ایران‌خودرو و سایپا؛ خودرو را انتخاب کنید و قطعه را سریع پیدا کنید.</p>
+    <form class="finder" id="finder">
+      <label class="field"><span>خودرو</span><select id="f-car"><option value="">همه خودروها</option></select></label>
+      <label class="field"><span>دسته قطعه</span><select id="f-cat"><option value="">همه دسته‌ها</option></select></label>
+      <label class="field"><span>نام قطعه یا کد فنی</span><input id="f-q" type="search" placeholder="مثلاً لنت ترمز"></label>
+      <button class="btn btn-accent"><span data-icon="search"></span> جستجو</button>
+    </form>
+  </div></section>
+
+  <section class="section"><div class="wrap">
+    <div class="head"><h2>دسته‌بندی قطعات</h2></div>
+    <div class="cats" id="cats"></div>
+  </div></section>
+
+  <section class="section"><div class="wrap">
+    <div class="head"><h2>خرید بر اساس خودرو</h2></div>
+    <div class="makers" id="makers"></div>
+  </div></section>
+
+  <section class="section" id="shop"><div class="wrap">
+    <div class="head"><h2>قطعات</h2><a href="#shop" id="reset">نمایش همه</a></div>
+    <div class="products" id="products"></div>
+    <p id="empty" hidden>قطعه‌ای با این مشخصات پیدا نشد. <a href="#contact">به ما پیام بدهید.</a></p>
+  </div></section>
+
+  <section class="section"><div class="wrap why">
+    <div><span data-icon="check"></span><h3>انتخاب بر اساس خودرو</h3><p>برای هر قطعه، خودروی سازگار مشخص است.</p></div>
+    <div><span data-icon="truck"></span><h3>سفارش آسان</h3><p>قطعه را در سبد بگذارید و سفارش را در واتساپ بفرستید.</p></div>
+    <div><span data-icon="chat"></span><h3>راهنمایی پیش از خرید</h3><p>اگر مطمئن نیستید، پیام بدهید تا بررسی کنیم.</p></div>
+  </div></section>
+
+  <section class="section" id="about"><div class="wrap"><div class="panel">
+    <h2>درباره ما</h2>
+    <p>نوین یدک شهریار فروشگاه لوازم یدکی خودروهای ایران‌خودرو و سایپا است. هدف ما این است که قطعه مناسب خودروی خود را ساده و سریع پیدا کنید.</p>
+  </div></div></section>
+
+  <section class="section" id="faq"><div class="wrap"><div class="panel">
+    <h2>سوالات متداول</h2>
+    <details><summary>چطور مطمئن شوم قطعه به خودرویم می‌خورد؟</summary><p>مدل خودرو و کد فنی را بررسی کنید یا پیش از خرید به ما پیام بدهید.</p></details>
+    <details><summary>چطور سفارش بدهم؟</summary><p>قطعه را به سبد اضافه کنید و دکمه «ارسال سفارش در واتساپ» را بزنید.</p></details>
+    <details><summary>پرداخت و ارسال چگونه است؟</summary><p>پس از ثبت پیام، موجودی، قیمت نهایی، روش پرداخت و ارسال در واتساپ با شما هماهنگ می‌شود.</p></details>
+  </div></div></section>
+
+  <section class="section" id="contact"><div class="wrap"><div class="cta">
+    <div><h2>قطعه‌ای را پیدا نکردید؟</h2><p>مدل خودرو و نام قطعه را برای ما بفرستید.</p></div>
+    <button class="btn" type="button" id="ask">پیام در واتساپ</button>
+  </div></div></section>
+</main>
+
+<footer class="site-footer"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="#"><b>ن</b>نوین یدک شهریار</a><p>لوازم یدکی ایران‌خودرو و سایپا</p></div>
+    <div><h3>دسترسی سریع</h3><ul><li><a href="#shop">قطعات</a></li><li><a href="#about">درباره ما</a></li><li><a href="#faq">سوالات متداول</a></li></ul></div>
+    <div><h3>تماس</h3><ul class="info" id="info"></ul></div>
+  </div>
+  <p class="legal">این فروشگاه مستقل است و نمایندگی رسمی خودروسازان نیست.</p>
+</div></footer>
+
+<dialog id="cart">
+  <div class="head"><h2>سبد خرید</h2><button class="btn btn-ghost" type="button" id="close">بستن</button></div>
+  <div id="rows"></div>
+  <div class="total"><span>جمع</span><span id="total"></span></div>
+  <form class="form" id="order">
+    <label>نام<input id="o-name" required></label>
+    <label>شهر و آدرس<textarea id="o-address" rows="2" required></textarea></label>
+    <button class="btn btn-accent">ارسال سفارش در واتساپ</button>
+  </form>
+</dialog>
+
+<script src="products.js"></script>
+<script src="icons.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
