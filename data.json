@@ -1,0 +1,100 @@
+{
+ "store": {
+  "whatsapp": "09981842307",
+  "phone": "09981842307",
+  "address": "",
+  "hours": "",
+  "delivery": "هزینه و زمان ارسال پس از ثبت سفارش هماهنگ می‌شود.",
+  "testPay": true
+ },
+ "products": [
+  {
+   "id": "p1",
+   "name": "لنت ترمز جلو",
+   "car": "پژو ۲۰۶",
+   "cat": "brake",
+   "price": 650000,
+   "code": "1001",
+   "image": "",
+   "stock": true,
+   "demo": true
+  },
+  {
+   "id": "p2",
+   "name": "فیلتر روغن",
+   "car": "پراید",
+   "cat": "filter",
+   "price": 120000,
+   "code": "1002",
+   "image": "",
+   "stock": true,
+   "demo": true
+  },
+  {
+   "id": "p3",
+   "name": "کمک فنر جلو",
+   "car": "سمند",
+   "cat": "suspension",
+   "price": 1850000,
+   "code": "1003",
+   "image": "",
+   "stock": true,
+   "demo": true
+  },
+  {
+   "id": "p4",
+   "name": "شمع موتور (۴ عدد)",
+   "car": "تیبا",
+   "cat": "engine",
+   "price": 480000,
+   "code": "1004",
+   "image": "",
+   "stock": true,
+   "demo": true
+  },
+  {
+   "id": "p5",
+   "name": "رادیاتور آب",
+   "car": "پژو ۴۰۵",
+   "cat": "cooling",
+   "price": 2900000,
+   "code": "1005",
+   "image": "",
+   "stock": true,
+   "demo": true
+  },
+  {
+   "id": "p6",
+   "name": "دیسک و صفحه کلاچ",
+   "car": "دنا",
+   "cat": "clutch",
+   "price": 4200000,
+   "code": "1006",
+   "image": "",
+   "stock": true,
+   "demo": true
+  },
+  {
+   "id": "p7",
+   "name": "کویل جرقه",
+   "car": "کوییک",
+   "cat": "electric",
+   "price": 920000,
+   "code": "1007",
+   "image": "",
+   "stock": true,
+   "demo": true
+  },
+  {
+   "id": "p8",
+   "name": "چراغ جلو",
+   "car": "ساینا",
+   "cat": "body",
+   "price": 2350000,
+   "code": "1008",
+   "image": "",
+   "stock": true,
+   "demo": true
+  }
+ ]
+}

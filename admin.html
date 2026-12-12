@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'self' https://api.github.com">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مدیریت نوین یدک شهریار</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="admin">
+<header class="header"><div class="wrap head-row"><span class="wordmark">مدیریت فروشگاه</span><a class="btn line" href="./">دیدن سایت</a><button class="btn line" id="logout" type="button" hidden>خروج</button></div></header>
+<main class="wrap narrow">
+  <form id="login" class="card form">
+    <h2>ورود</h2>
+    <p>کلید دسترسی (Token) را وارد کنید. بدون این کلید هیچ‌کس نمی‌تواند چیزی را تغییر دهد.</p>
+    <label>کلید دسترسی<input id="token" type="password" required autocomplete="off" dir="ltr"></label>
+    <label>نام کاربری گیت‌هاب<input id="owner" required dir="ltr" pattern="[A-Za-z0-9\-]+"></label>
+    <label>نام مخزن<input id="repo" required dir="ltr" pattern="[A-Za-z0-9._\-]+"></label>
+    <label class="check"><input type="checkbox" id="remember"> مرا به خاطر بسپار (فقط روی گوشی خودتان)</label>
+    <button class="btn">ورود</button>
+  </form>
+
+  <div id="panel" hidden>
+    <form id="product" class="card form">
+      <h2 id="form-title">افزودن قطعه</h2>
+      <label>نام قطعه<input id="p-name" required maxlength="100"></label>
+      <label>خودرو<select id="p-car"></select></label>
+      <label>دسته<select id="p-cat"></select></label>
+      <label>قیمت (تومان)<input id="p-price" required inputmode="numeric" maxlength="15"></label>
+      <label>کد فنی (اختیاری)<input id="p-code" maxlength="40"></label>
+      <label>عکس قطعه<input id="p-image" type="file" accept="image/jpeg,image/png,image/webp"></label>
+      <label class="check"><input type="checkbox" id="p-stock" checked> موجود است</label>
+      <button class="btn">ثبت در فهرست</button>
+      <button class="btn line" type="button" id="cancel" hidden>انصراف از ویرایش</button>
+    </form>
+
+    <div class="card"><h2>قطعه‌ها</h2><button class="btn line" type="button" id="del-demo">حذف همه نمونه‌ها</button><div id="list"></div></div>
+
+    <form id="settings" class="card form">
+      <h2>اطلاعات فروشگاه</h2>
+      <label>شماره واتساپ<input id="s-whatsapp" type="tel" maxlength="20" required></label>
+      <label>تلفن<input id="s-phone" type="tel" maxlength="20"></label>
+      <label>نشانی<input id="s-address" maxlength="200"></label>
+      <label>ساعت کاری<input id="s-hours" maxlength="100"></label>
+      <label>توضیح ارسال<textarea id="s-delivery" maxlength="300" rows="2"></textarea></label>
+      <label class="check"><input type="checkbox" id="s-testPay"> نمایش دکمه «پرداخت آزمایشی»</label>
+    </form>
+
+    <div class="publish"><span id="dirty">تغییری ثبت نشده</span><button class="btn" type="button" id="publish">انتشار روی سایت</button></div>
+  </div>
+</main>
+<div id="toast" role="status" hidden></div>
+<script src="common.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>
